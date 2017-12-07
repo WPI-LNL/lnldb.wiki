@@ -12,3 +12,16 @@ First off: [read the documentation](https://docs.djangoproject.com/en/stable). T
  - Models need to be created in the database and updated after you change the layout of its fields using migrations*. These are powerful enough allow you to convert data in any schema over the history of the project to any other schema (usually the most recent one). Generate them with `python manage.py makemigrations` and run with `python manage.py migrate`.
  - Django crosses foreign key boundaries lazily, so to reduce the total number of SQL queries, use the .select_related and .prefetch_related methods to eager-load foreign-key and many-to-many relations. Django-debug-toolbar is supremely useful here. 
  
+## Templates and other web content
+ It would be a pain to generate HTML in python, so we use the [Django Template Language](https://docs.djangoproject.com/en/stable/topics/templates/). This was django's original claim-to-fame, and it is generally far easier to edit this part than the python code. Our templates are in the site_tmpl folder, the layout of which is generally a mess, so just check which template file is referenced in the view. 
+
+We also make heavy use of object-level permissions (eg. a crew-chief can add a report to their event, but not any event). These are controlled by if-like tags with 'if' replaced by permission (provided by the django-permission package). Eg: 
+```
+{% permission request.user has 'events.edit_event' of event %}
+You can edit {{ event }}!
+{% elpermission request.user has 'events.view_event' of event %}
+You can view {{ event }}!
+{% else %}
+Event? What event?
+{% endpermission %}
+```
