@@ -17,7 +17,7 @@
     - Run tests: `python manage.py test -n` ('-n' bypasses database migrations) 
     - REPL with data: `python manage.py shell_plus`
 
-## On a Windows machine
+## On Windows or any OS with PyCharm
  1. Install [PyCharm Professional](https://www.jetbrains.com/pycharm/download/). There are free open-source/education licenses available.
  2. Clone the repo in the software
  3. Specify requirements file as "requirements_debug.txt"
