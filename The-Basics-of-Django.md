@@ -1,4 +1,4 @@
-First off: [read the documentation](https://docs.djangoproject.com/en/stable). The django documentation is amazing, and this is only a very brief overview on the basics of basics. We currently support Django 1.8-1.11 on Python 2.7/3.4+.
+First off: [read the documentation](https://docs.djangoproject.com/en/stable). The django documentation is amazing, and this is only a very brief overview on the basics of basics. We currently support Django 2.2.13 or later on Python 3.4+.
 
 ## Loading a page
 1. When started, django reads the urlpatterns in `lnldb/urls.py`.
