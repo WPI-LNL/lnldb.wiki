@@ -1,7 +1,7 @@
 ## On a Linux/Mac machine
 ### Creation
  0. Clone the repo and `cd` into it.
- 1. Make sure you have python, pip, and prereqs for Pillow installed. We support 2.7 (with django <2.0) and 3.4+ (all versions).
+ 1. Make sure you have python, pip, and prereqs for Pillow installed. We support python 3.4+ (with django > 2.0).
     - Mac: `brew install python && sudo pip install virtualenv`
     - Ubuntu: `sudo apt-get install python{,-dev,-pip,-imaging,-virtualenv} build-essential`
     - Other Linux: Ensure you have python, pip, virtualenv, and a compiler. 
